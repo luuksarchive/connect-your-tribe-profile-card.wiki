@@ -29,12 +29,12 @@
 
 <h2 id="ontwerp">✏️ Ontwerp</h2>
 
-***
+![luukbrauckmann](https://user-images.githubusercontent.com/47314813/220659084-2d1bcc8b-5ce3-4e98-82f8-99109d7ec9e2.png)
 
 
 <h2 id="bouw">🏗️ Bouw</h2>
 
-***
+De app wordt gebouwd in ExpressJS en EJS. De pagina wordt server side gerendered
 
 
 <h2 id="integratie">🌍 Integratie</h2>
