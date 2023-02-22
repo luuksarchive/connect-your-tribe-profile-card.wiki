@@ -39,7 +39,7 @@ De app wordt gebouwd in ExpressJS en EJS. De pagina wordt server side gerendered
 
 <h2 id="integratie">🌍 Integratie</h2>
 
-***
+De website staat live op Cyclic. De website wordt automatisch live gezet wanneer er een update in de main branch op GitHub is.
 
 
 <h2 id="test">🧪 Test</h2>
