@@ -44,4 +44,5 @@ De website staat live op Cyclic. De website wordt automatisch live gezet wanneer
 
 <h2 id="test">🧪 Test</h2>
 
-***
+Lighthouse toegankelijkheids score
+![image](https://user-images.githubusercontent.com/47314813/220670456-400c5b38-6f30-4917-ad0d-a768b0336db2.png)
