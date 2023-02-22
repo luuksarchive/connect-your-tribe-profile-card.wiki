@@ -24,7 +24,7 @@
 
 <h2 id="analyse">🔎 Analyse</h2>
 
-***
+> Redesign je visitekaartje op basis van een bestaande API.
 
 
 <h2 id="bouw">🏗️ Bouw</h2>
