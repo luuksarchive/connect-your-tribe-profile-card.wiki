@@ -27,6 +27,11 @@
 > Redesign je visitekaartje op basis van een bestaande API.
 
 
+<h2 id="ontwerp">✏️ Ontwerp</h2>
+
+***
+
+
 <h2 id="bouw">🏗️ Bouw</h2>
 
 ***
